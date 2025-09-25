@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bendago — Lead Generation & Growth</title>
+  <meta name="description" content="Rethink lead generation and drive real growth with precision-led strategies tailored to your business.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --bg-1:#0B0B12;
+      --bg-2:#0F0F1A;
+      --card:#111120;
+      --border:#23233A;
+      --text:#E6E6F2;
+      --muted:#A1A1C6;
+      --brand:#6D5DFF;
+      --brand-2:#8B7BFF;
+    }
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .container { max-width: 1100px; }
+    .glow { box-shadow: 0 0 0 1px var(--border) inset, 0 10px 40px -10px rgba(109,93,255,.35); }
+    .brand-gradient{
+      background-image: radial-gradient(800px 400px at 10% -10%, rgba(109,93,255,.15), transparent),
+                        radial-gradient(600px 300px at 90% -10%, rgba(139,123,255,.12), transparent);
+    }
+    .btn-primary{ background: linear-gradient(180deg, var(--brand), #5749ff); }
+    .btn-primary:hover{ filter: brightness(1.05); }
+    .btn-outline{ border:1px solid var(--border); background: transparent; }
+    .btn-outline:hover{ background: rgba(139,123,255,.08); }
+    .logo-text { font-size:1.5rem; font-weight:800; letter-spacing:-0.03em; }
+    .logo-text .go { color: var(--brand); }
+    details[open] summary .chev { transform: rotate(180deg); }
+    summary { list-style: none; }
+    summary::-webkit-details-marker { display:none; }
+  </style>
+</head>
+<body class="h-full bg-[var(--bg-1)] text-[var(--text)] antialiased brand-gradient">
+
+  <!-- Top Nav -->
+  <header class="sticky top-0 z-40 bg-[var(--bg-1)]/75 backdrop-blur border-b border-[var(--border)]">
+    <nav class="mx-auto container flex items-center justify-between py-4 px-4">
+      <a href="#" class="flex items-center gap-3">
+        <div class="logo-text">BENDA<span class="go">GO</span></div>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium text-[var(--muted)]">
+        <a href="#features" class="hover:text-[var(--text)]">Features</a>
+        <a href="#pricing" class="hover:text-[var(--text)]">Pricing</a>
+        <a href="#faq" class="hover:text-[var(--text)]">FAQ</a>
+        <a href="#contact" class="hover:text-[var(--text)]">Contact</a>
+        <a href="https://calendly.com/rodrigo-agosto/discovery" class="px-4 py-2 rounded-xl btn-primary text-white glow">Book a 30‑min Discovery Call</a>
+      </div>
+      <a href="https://calendly.com/rodrigo-agosto/discovery" class="md:hidden px-4 py-2 rounded-xl btn-primary text-white text-sm glow">Book</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="border-b border-[var(--border)]">
+    <div class="container mx-auto px-4 pt-16 pb-12 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+          Rethink Lead Generation. <span class="text-[var(--brand-2)]">Drive Real Growth.</span>
+        </h1>
+        <p class="mt-5 text-lg text-[var(--muted)]">
+          Expand your reach. Increase revenue. With precision‑led strategies tailored to your business, we turn your goals into results.
+        </p>
+        <div class="mt-8 flex gap-3">
+          <a href="https://calendly.com/rodrigo-agosto/discovery" class="px-5 py-3 rounded-xl btn-primary text-white font-semibold glow">Book a 30‑min Discovery Call</a>
+          <a href="#features" class="px-5 py-3 rounded-xl btn-outline font-semibold text-[var(--text)]">See how it works</a>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="aspect-[4/3] w-full rounded-2xl border border-[var(--border)] bg-[var(--card)] glow overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1600&auto=format&fit=crop" alt="" class="w-full h-full object-cover opacity-80 mix-blend-luminosity">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="py-16 border-b border-[var(--border)]">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-extrabold">What We Provide</h2>
+      <p class="mt-2 text-[var(--muted)]">Built for clarity, speed, and measurable outcomes.</p>
+      <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl border border-[var(--border)] bg-[var(--card)] glow">
+          <h3 class="font-bold text-lg">Targeted Lead Delivery</h3>
+          <p class="mt-2 text-[var(--muted)]">We generate high‑quality, conversion‑ready leads that align with your ideal customers.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-[var(--border)] bg-[var(--card)] glow">
+          <h3 class="font-bold text-lg">Custom Marketing Funnels</h3>
+          <p class="mt-2 text-[var(--muted)]">From initial interest to final purchase, our funnels guide prospects smoothly through the decision journey.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-[var(--border)] bg-[var(--card)] glow">
+          <h3 class="font-bold text-lg">Expert Strategy &amp; Support</h3>
+          <p class="mt-2 text-[var(--muted)]">Ongoing consulting and insights to refine your approach and amplify performance.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-[var(--border)] bg-[var(--card)] glow">
+          <h3 class="font-bold text-lg">Seamless Tool Integration</h3>
+          <p class="mt-2 text-[var(--muted)]">Plug into your existing systems and workflows without disruption.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-16 border-b border-[var(--border)]">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-extrabold">Simple, All‑In Pricing</h2>
+      <p class="mt-2 text-[var(--muted)]">One plan that covers everything you need to generate predictable growth.</p>
+      <div class="mt-10 border border-[var(--border)] rounded-2xl p-6 bg-[var(--card)] glow">
+        <h3 class="text-xl font-bold">Bendago Growth Package</h3>
+        <div class="mt-3 text-4xl font-extrabold">$2,997</div>
+        <p class="mt-2 text-[var(--muted)]">Clear deliverables. Clear communication. No add‑ons or hidden fees.</p>
+        <ul class="mt-5 space-y-2 text-[var(--muted)]">
+          <li>• Targeted lead delivery to your ideal audience</li>
+          <li>• Full funnel build or optimization</li>
+          <li>• Creative and copy guidance for conversions</li>
+          <li>• Tracking & analytics setup + performance reviews</li>
+          <li>• Seamless integration with your current tools</li>
+          <li>• Priority support via email/SMS/phone</li>
+        </ul>
+        <a href="https://calendly.com/rodrigo-agosto/discovery" class="mt-6 inline-block px-5 py-3 rounded-xl btn-primary text-white font-semibold glow">Book Your 30‑min Discovery Call</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ with dropdowns -->
+  <section id="faq" class="py-16 border-b border-[var(--border)]">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-extrabold">Frequently Asked Questions</h2>
+      <div class="mt-8 space-y-3">
+        <details class="rounded-xl border border-[var(--border)] bg-[var(--card)] glow">
+          <summary class="cursor-pointer flex items-center justify-between p-4">
+            <span class="font-semibold">What differentiates your lead generation approach?</span>
+            <svg class="chev h-4 w-4 text-[var(--muted)] transition-transform" viewBox="0 0 20 20" fill="currentColor"><path d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.08 1.04l-4.25 4.25a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z"/></svg>
+          </summary>
+          <div class="px-4 pb-4 text-[var(--muted)]">We focus on data, user behavior, and relentless iteration — not one‑size‑fits‑all. Every campaign is built around your goals, audience, and sales motion.</div>
+        </details>
+        <details class="rounded-xl border border-[var(--border)] bg-[var(--card)] glow">
+          <summary class="cursor-pointer flex items-center justify-between p-4">
+            <span class="font-semibold">What does the consultation process look like?</span>
+            <svg class="chev h-4 w-4 text-[var(--muted)] transition-transform" viewBox="0 0 20 20" fill="currentColor"><path d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.08 1.04l-4.25 4.25a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z"/></svg>
+          </summary>
+          <div class="px-4 pb-4 text-[var(--muted)]">We start by mapping goals, audience, and current efforts. Then we propose a plan with milestones and begin execution with clear, measurable checkpoints.</div>
+        </details>
+        <details class="rounded-xl border border-[var(--border)] bg-[var(--card)] glow">
+          <summary class="cursor-pointer flex items-center justify-between p-4">
+            <span class="font-semibold">Can I adjust scope if we need more?</span>
+            <svg class="chev h-4 w-4 text-[var(--muted)] transition-transform" viewBox="0 0 20 20" fill="currentColor"><path d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.08 1.04l-4.25 4.25a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z"/></svg>
+          </summary>
+          <div class="px-4 pb-4 text-[var(--muted)]">Yes — we’ll align on any additional deliverables or timelines and keep communication clear so expectations stay realistic.</div>
+        </details>
+        <details class="rounded-xl border border-[var(--border)] bg-[var(--card)] glow">
+          <summary class="cursor-pointer flex items-center justify-between p-4">
+            <span class="font-semibold">How soon can I expect to see results?</span>
+            <svg class="chev h-4 w-4 text-[var(--muted)] transition-transform" viewBox="0 0 20 20" fill="currentColor"><path d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.08 1.04l-4.25 4.25a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z"/></svg>
+          </summary>
+          <div class="px-4 pb-4 text-[var(--muted)]">Early signals often appear within weeks. Consistent, predictable growth typically becomes clear within 2–3 months of focused execution.</div>
+        </details>
+      </div>
+      <div class="mt-10">
+        <a href="https://calendly.com/rodrigo-agosto/discovery" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl btn-primary text-white font-semibold glow">Still have questions? Book your 30‑min call</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Footer -->
+  <footer id="contact">
+    <div class="container mx-auto px-4 py-12 grid md:grid-cols-2 gap-8">
+      <div>
+        <div class="logo-text">BENDA<span class="go">GO</span></div>
+        <p class="mt-3 text-[var(--muted)]">Ready to amplify your lead generation and grow with confidence?</p>
+        <a href="https://calendly.com/rodrigo-agosto/discovery" class="mt-4 inline-block px-5 py-3 rounded-xl btn-primary text-white font-semibold glow">Book your 30‑min Discovery Call</a>
+      </div>
+      <div class="grid grid-cols-2 gap-4 text-sm text-[var(--muted)]">
+        <div>
+          <div class="font-bold text-[var(--text)]">Company</div>
+          <ul class="mt-2 space-y-1">
+            <li><a href="#features" class="hover:text-[var(--text)]">Features</a></li>
+            <li><a href="#pricing" class="hover:text-[var(--text)]">Pricing</a></li>
+            <li><a href="#faq" class="hover:text-[var(--text)]">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="font-bold text-[var(--text)]">Contact</div>
+          <ul class="mt-2 space-y-1">
+            <li><a href="mailto:rodrigo@bendago.org" class="hover:text-[var(--text)]">rodrigo@bendago.org</a></li>
+            <li><a href="https://calendly.com/rodrigo-agosto/discovery" class="hover:text-[var(--text)]">Book a call</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="py-6 border-t border-[var(--border)] text-center text-sm text-[var(--muted)]">
+      © 2025 BENDAGO. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
